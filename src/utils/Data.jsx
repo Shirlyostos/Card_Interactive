@@ -17,7 +17,6 @@ export default function Data() {
             imagen: "https://picsum.photos/400/300?random=3",
             titulo: "Card 3",
             descripcion: "Relajante vista de una playa tropical"
-        }
-    ];
+  }
+];
 }
-
